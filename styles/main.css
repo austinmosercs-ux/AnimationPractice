@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #181818;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.word-container {
+    position: relative;
+    width: 400px;
+    height: 150px;
+    margin: 0 auto;
+}
+
+.letter {
+    position: absolute;
+    font-size: 70px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Initial positions for LEMON */
+.letter-M {
+    left: 140px;
+    top: 50px;
+    animation: animateM 5s infinite ease-in-out;
+}
+
+.letter-E {
+    left: 70px;
+    top: 50px;
+    animation: animateE 5s infinite ease-in-out;
+}
+
+.letter-L {
+    left: 0px;
+    top: 50px;
+    animation: animateL 5s infinite ease-in-out;
+}
+
+.letter-O {
+    left: 210px;
+    top: 50px;
+    animation: animateO 5s infinite ease-in-out;
+}
+
+.letter-N {
+    left: 280px;
+    top: 50px;
+    animation: animateN 5s infinite ease-in-out;
+}
+
+/* M swaps to position 0 - changes position + color*/
+@keyframes animateM {
+
+    0%,
+    100% {
+        left: 140px;
+        top: 50px;
+        color: #FFD700;
+    }
+
+    50% {
+        left: 0px;
+        top: 50px;
+        color: #2ecc71;
+    }
+}
+
+/* E stays - changes color + rotation */
+@keyframes animateE {
+
+    0%,
+    100% {
+        color: #FFD700;
+        transform: rotate(0deg);
+    }
+
+    50% {
+        color: #2ecc71;
+        transform: rotate(360deg);
+    }
+}
+
+
+/* L swaps to position 2 - changes position + color */
+@keyframes animateL {
+
+    0%,
+    100% {
+        left: 0px;
+        top: 50px;
+        color: #FFD700;
+    }
+
+    50% {
+        left: 140px;
+        top: 50px;
+        color: #e74c3c;
+    }
+}
+
+/* O stays - changes color + blur */
+@keyframes animateO {
+
+    0%,
+    100% {
+        color: #FFD700;
+        filter: blur(0px);
+    }
+
+    25% {
+        color: #e74c3c;
+        transform: scale(0.8);
+        filter: blur(3px);
+
+    }
+
+    50% {
+        color: #e74c3c;
+        filter: blur(0px);
+    }
+
+    75% {
+        color: #e74c3c;
+        transform: scale(1);
+        filter: blur(0px);
+    }
+}
+
+/* N stays - changes color + blur */
+@keyframes animateN {
+
+    0%,
+    100% {
+        color: #FFD700;
+        filter: blur(0px);
+    }
+
+    25% {
+        color: #e74c3c;
+        transform: scale(1.2);
+        filter: blur(3px);
+
+    }
+
+    50% {
+        color: #e74c3c;
+        filter: blur(0px);
+    }
+
+    75% {
+        color: #e74c3c;
+        transform: scale(1);
+        filter: blur(0px);
+    }
+}
